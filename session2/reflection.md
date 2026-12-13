@@ -1,0 +1,5 @@
+Q1: An Issue records why a change is needed and what must be true for it to be accepted. A pull request shows the actual change and gives a place to review and discuss it before it reaches main. Linking them with "Closes #1" connects the reason to the change. Later, anyone can trace a line of work back to who asked for it, what was changed and who checked it
+
+Q2: branch-a and branch-b both started from the same commit on main and changed the same line of session2/conflict-demo.md, one to staging and the other to production. Merging branch-a worked, but when branch-b was merged, Git could not decide which value was correct. A team can reduce conflicts by keeping branches small and short-lived and pulling from main often. Members should also tell each other when they are working on the same file.
+
+Q3: There would be no chance to review the change before it affects everyone's copy of main. Mistakes, unrelated files or even passwords could get in unnoticed. The team would also lose the discussion and approval record that explains why the change was accepted. Tracing a problem back to its reason would then be much harder.
